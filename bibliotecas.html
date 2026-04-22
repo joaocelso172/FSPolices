@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Oráculo Diário | Bibliotecas Usadas</title>
+    <meta
+      name="description"
+      content="Página dedicada às bibliotecas e tecnologias usadas no Meu Oráculo Diário."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="libs">
+    <div class="page-shell">
+      <header class="hero hero-compact">
+        <nav class="topbar">
+          <a class="brand" href="./index.html">Meu Oráculo Diário</a>
+          <div class="topbar-links">
+            <a href="./index.html#termos">Termos de Uso</a>
+            <a href="./index.html#privacidade">Privacidade</a>
+            <a href="./bibliotecas.html" aria-current="page">Bibliotecas Usadas</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid hero-grid-single">
+          <div class="hero-copy">
+            <span class="eyebrow">Documentação Técnica</span>
+            <h1>Bibliotecas usadas</h1>
+            <p class="lead">
+              Esta página foi preparada para apresentar as dependências do projeto
+              com uma descrição simples da finalidade de cada uma.
+            </p>
+            <a class="button button-primary" href="./index.html">Voltar para políticas</a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="section libs-section">
+          <div class="section-heading">
+            <span class="section-kicker">Inventário</span>
+            <h2>Dependências documentadas</h2>
+            <p>
+              Você pode manter esta lista atualizada conforme o projeto evolui.
+              Se ainda não quiser expor bibliotecas específicas, basta editar o
+              arquivo de dados em <code>script.js</code>.
+            </p>
+          </div>
+
+          <div class="libs-stage libs-stage-full">
+            <div class="libs-grid libs-grid-full" data-libs-full></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <strong>Meu Oráculo Diário</strong>
+          <p>Catálogo público de bibliotecas, serviços e base técnica do app.</p>
+        </div>
+        <p class="footer-note">
+          Última atualização visual desta página: <span data-current-date></span>
+        </p>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
